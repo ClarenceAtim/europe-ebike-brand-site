@@ -12,3 +12,11 @@ if(scrim)scrim.addEventListener('click',function(){setDrawer(false);});
 if(drawer)drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setDrawer(false);});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false);});
 })();
+/* Colour swatches: switch the model photo per colour (2026-12-28). */
+document.addEventListener('click',function(e){
+var sw=e.target.closest('[data-swatch]');if(!sw)return;
+var card=sw.closest('.model');if(!card)return;
+var img=card.querySelector('[data-card-img]');if(img)img.src=sw.dataset.img;
+card.querySelectorAll('[data-swatch]').forEach(function(b){var on=b===sw;
+b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false');});
+var lbl=card.querySelector('[data-color-name]');if(lbl)lbl.textContent='Colour: '+sw.dataset.color;});
