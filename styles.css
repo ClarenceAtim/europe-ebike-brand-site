@@ -115,3 +115,6 @@ dialog h2{margin:.3rem 2rem .3rem 0}
 .model .card-btns .btn{flex:1 1 46%;text-align:center}
 a.cart-icon{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 @media(max-width:420px){.card-btns{flex-direction:row}.card-btns .btn{flex:1 1 46%}.btn.small{width:auto}}
+
+/* studio photos 2026-12-28 */
+.model img,.hero img{background:#fff;object-fit:contain}
